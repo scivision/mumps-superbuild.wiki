@@ -74,8 +74,10 @@ cmake --build buildg &> gcc15.sh
  * shared, Build shared libraries
 
 -- Configuring done (7.4s)
+
+
 -- Generating done (0.0s)
 -- Build files have been written to: $HOME/mumps/buildg
 ```
 
-[gcc15.log](https://github.com/user-attachments/files/20595257/gcc15.log)
+[gcc15.log](https://github.com/user-attachments/files/20595331/gcc15.log)
