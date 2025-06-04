@@ -2,7 +2,7 @@ For reference, here is the GCC 15.1.0 build log from macOS, created by:
 
 ```sh
 cmake -Bbuildg
-cmake --build buildg &> gcc15.sh
+cmake --build buildg -v &> gcc15.sh
 ```
 
 ```
