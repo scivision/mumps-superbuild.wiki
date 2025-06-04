@@ -2,7 +2,7 @@ Using AppleClang 17.0 and Flang 20.1.6 compiler on macOS, the following configur
 
 ```sh
 cmake -Bbuild
-cmake --build build &> flang.log
+cmake --build build -v &> flang.log
 ```
 
 ```
