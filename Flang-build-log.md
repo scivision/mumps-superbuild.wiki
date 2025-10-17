@@ -1,5 +1,7 @@
 Using AppleClang 17.0 and FlangLLVM compiler on macOS, the following configure and build logs result.
 
+We observe that Flang 20 and 21 at least need GNU Make to build as Ninja fails on a couple source files' syntax.
+
 ```sh
 cmake -Bbuild
 cmake --build build -v &> flang.log
