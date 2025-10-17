@@ -69,5 +69,5 @@ cmake --build build -v &> flang.log
 -- Build files have been written to: $HOME/mumps/build
 ```
 
-[flang20_ninja.log](https://github.com/user-attachments/files/20595340/flang.log)
-[flang21_gmake.log](https://github.com/user-attachments/files/22976924/flang21_gmake.log)
+* [flang20_ninja.log](https://github.com/user-attachments/files/20595340/flang.log)
+* [flang21_gmake.log](https://github.com/user-attachments/files/22976924/flang21_gmake.log)
